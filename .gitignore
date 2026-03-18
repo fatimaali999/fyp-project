@@ -1,2 +1,49 @@
 node_modules/
 .env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+backend/venv/
+
+# JS/TS build artifacts
+dist/
+coverage/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs/runtime
+*.log
+backend/stdout.txt
+backend/stderr.txt
+backend/error.txt
+backend/backend_log.txt
+
+# Local uploads and generated media/artifacts
+uploads/
+backend/uploads/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# OS
+.DS_Store
+Thumbs.db
